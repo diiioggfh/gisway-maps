@@ -1,0 +1,1 @@
+GISway offline map of Algeria: PMTiles cut from the Protomaps OpenStreetMap basemap (z0–14). Data © OpenStreetMap contributors (ODbL), basemap by Protomaps. Read by the GISway server by byte ranges.
